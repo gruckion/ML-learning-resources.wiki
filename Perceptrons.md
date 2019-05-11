@@ -40,14 +40,10 @@ The major weakness of a single neuron is that it can not classify items between 
 ### Perceptron Learning Algorithm
 - \alpha: the learning rate
 - w: weight vector
-- t: target (0, 1)
+- t: target (0, 1): technically t sub i where i is the input vector as it is t for each sample.
 - i: input vector
-- p(i): Perceptron output (0 or 1) (also depends on the weights)
+- p(i): Perceptron output (0 or 1): (also depends on the weights)
 
 <img src="https://i.imgur.com/NcbcIlt.png" height="50" />
 
 The larger the value of \alpha means bigger changes are made to the weights each time the learning algorithm updates. A value that is too larger will cause the values to oscillate back and forth without homing in on a solution. Some times \alpha is a function of time. The `\alpha(t-P(i))` is a scalar this forms an element-wise update to the corresponding weight vectors as shown in the equation above.
-
-https://youtu.be/aiDv1NPdXvU?t=1153 
-
-
